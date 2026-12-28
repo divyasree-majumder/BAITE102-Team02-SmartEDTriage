@@ -4,7 +4,7 @@ BAITE102 (Data Structures and Algorithms) project under Dr. Priya V. Covers M1, 
 
 ## Team-2
 - Divyasree Majumder (26BIT0328)
-- 
+- Swasti Jain (26BIT0367)
 
 ## Problem statement
 Emergency departments order patients by acuity, so low-acuity cases can sit waiting indefinitely when urgent arrivals keep coming in. We are building an indexed priority queue in C that supports decrease-key when vitals worsen and uses a bounded aging rule so nobody waits past their triage level's limit. A discrete-event simulator on synthetic ED visits will compare time-to-doctor per triage level, max wait, throughput, and heap operation counts against static ESI ordering as arrival rates grow.
